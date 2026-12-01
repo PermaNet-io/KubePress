@@ -31,5 +31,8 @@
       ],
       "groupName": "github-actions"
     }
+  ],
+  "postUpdateOptions": [
+    "gomodTidy"
   ]
 }
